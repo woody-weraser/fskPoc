@@ -1,0 +1,60 @@
+Subject: Fwd: Customs clearance documents
+From: fsk-logistics@fsk.com
+To: fsk-inbox@weraser.com
+Date: Wed, 10 Jun 2026 09:30:00 +0900
+Message-ID: <outer-003@fsk.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4196770366721798044=="
+
+--===============4196770366721798044==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Forwarding the customs docs received from our broker.
+
+--===============4196770366721798044==
+Content-Type: message/rfc822
+Content-Transfer-Encoding: 8bit
+Content-Disposition: attachment; filename="original.eml"
+MIME-Version: 1.0
+
+Subject: Customs clearance documents
+From: broker@customs.example
+To: fsk-logistics@fsk.com
+Date: Wed, 10 Jun 2026 09:30:00 +0900
+Message-ID: <inner-003@customs.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8562793634874559857=="
+
+--===============8562793634874559857==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Attached: certificate of origin and packing details for entry MRN26KR123.
+
+--===============8562793634874559857==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="certificate_of_origin.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjcKJcK1wrYKCjEgMCBvYmoKPDwvVHlwZS9DYXRhbG9nL1BhZ2VzIDIgMCBSPj4KZW5k
+b2JqCgoyIDAgb2JqCjw8L1R5cGUvUGFnZXMvQ291bnQgMS9LaWRzWzQgMCBSXT4+CmVuZG9iagoK
+MyAwIG9iago8PC9Gb250PDwvaGVsdiA1IDAgUj4+Pj4KZW5kb2JqCgo0IDAgb2JqCjw8L1R5cGUv
+UGFnZS9NZWRpYUJveFswIDAgNTk1IDg0Ml0vUm90YXRlIDAvUmVzb3VyY2VzIDMgMCBSL1BhcmVu
+dCAyIDAgUi9Db250ZW50c1s2IDAgUl0+PgplbmRvYmoKCjUgMCBvYmoKPDwvVHlwZS9Gb250L1N1
+YnR5cGUvVHlwZTEvQmFzZUZvbnQvSGVsdmV0aWNhL0VuY29kaW5nL1dpbkFuc2lFbmNvZGluZz4+
+CmVuZG9iagoKNiAwIG9iago8PC9MZW5ndGggMTczL0ZpbHRlci9GbGF0ZURlY29kZT4+CnN0cmVh
+bQp42lWOvapCMRCE+zzF1sLV7GZ/PHC5xUUbOyGdWCjmYKGFjc/vnO0kTDaEb2a2vMp/L0wVhymE
+woT6s2zu4/EmZuoznX61qZmY6qQONWW8TarO6sttgt+Axt+5H0qlH7Y1s1LfFbgttlF9Dgl1C2kX
+eBgpN7Xk+yo7QJiPUHCTgPfMDvHJAxrpu2abKX874WvJDTe3JDH0KtWwKNqW3Qeia86W7n0vx/IB
+NEU6ngplbmRzdHJlYW0KZW5kb2JqCgp4cmVmCjAgNwowMDAwMDAwMDAwIDAwMDAxIGYgCjAwMDAw
+MDAwMTYgMDAwMDAgbiAKMDAwMDAwMDA2MiAwMDAwMCBuIAowMDAwMDAwMTE0IDAwMDAwIG4gCjAw
+MDAwMDAxNTUgMDAwMDAgbiAKMDAwMDAwMDI2MiAwMDAwMCBuIAowMDAwMDAwMzUxIDAwMDAwIG4g
+Cgp0cmFpbGVyCjw8L1NpemUgNy9Sb290IDEgMCBSL0lEWzxDMjg2QzNCMUMyOUMzMEMzQUYxOEMy
+ODBDMjg2QzNBNz48RUFFOUY4OTY3OTdFNUMxNDUyQTc1OUFDRjQxMTA4MDU+XT4+CnN0YXJ0eHJl
+Zgo1OTMKJSVFT0YK
+
+--===============8562793634874559857==--
+
+--===============4196770366721798044==--

@@ -1,0 +1,22 @@
+# 시크릿 / 자격증명 — 절대 커밋 금지
+.env
+*.json
+!package.json
+weraser-api-*.json
+
+# DB / 런타임
+*.db
+*.sqlite
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# 주의: samples/*.eml 은 "합성" 테스트 픽스처라 커밋 대상.
+# FSK 실제 메일(.eml) 을 받으면 별도 비공개 디렉터리에 두고 커밋하지 말 것.

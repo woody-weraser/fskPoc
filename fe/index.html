@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FSK Mail Analyzer — 수동 테스트</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>FSK Mail Analyzer <span class="muted">POC</span></h1>
+    <nav>
+      <a href="/ui/" class="active">수동 테스트</a>
+      <a href="/ui/history.html">처리 내역</a>
+    </nav>
+    <div id="config"></div>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>메일 직접 입력 → 분석</h2>
+      <form id="form">
+        <label>제목</label>
+        <input type="text" id="subject" placeholder="예: Commercial Invoice for PO-2026-001">
+        <label>본문</label>
+        <textarea id="body" placeholder="메일 본문을 붙여넣으세요"></textarea>
+        <label>첨부파일 (선택 — PDF / 이미지 / 엑셀 / docx)</label>
+        <input type="file" id="file">
+        <div class="row" style="margin-top:16px;">
+          <button type="submit" id="submit">분석 실행</button>
+          <label class="row" style="margin:0; font-weight:400;">
+            <input type="checkbox" id="persist"> 결과를 처리 내역에 저장
+          </label>
+        </div>
+      </form>
+    </div>
+
+    <div id="result"></div>
+  </main>
+
+  <script src="app.js"></script>
+  <script>initManualPage();</script>
+</body>
+</html>
